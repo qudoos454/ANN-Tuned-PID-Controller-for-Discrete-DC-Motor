@@ -1,0 +1,33 @@
+# MATLAB autosave / backup files
+*.asv
+*.m~
+*.autosave
+*.mlx~
+
+# Simulink cache and generated code
+slprj/
+*.slxc
+*.slx.autosave
+*.slx.original
+*.slx.r*
+codegen/
+*_grt_rtw/
+*_ert_rtw/
+*.sldd.autosave
+
+# Compiled MEX files
+*.mex*
+*.mexw64
+*.mexa64
+*.mexmaci64
+
+# Temporary and system files
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# NOTE: .mat files (dc_motor_params, pid_params, digital_params,
+# training_data, trained_ann) are intentionally NOT ignored, because each
+# phase loads the .mat file saved by the previous phase.
