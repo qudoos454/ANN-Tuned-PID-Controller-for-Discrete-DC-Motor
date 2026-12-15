@@ -280,20 +280,6 @@ Four strategies are compared under the same conditions (reference = 1 rad/s): op
 - Results are from simulation only; no hardware validation yet.
 - Possible next steps: train on gains obtained from an optimizer (e.g. PSO / genetic algorithm / reinforcement learning), add measurement noise and load-torque variations, and deploy on a microcontroller with a real motor and encoder.
 
----
-
-## Team
-
-| Name | Roll No. |
-|---|---|
-| Abdul Qudoos ([LinkedIn](https://www.linkedin.com/in/abdul-qudoos-shaikh-a1b11b27a/)) | 22ES052 |
-| Bashir Ahmed | 22ES058 |
-| Abdul Qadeer | 22ES078 |
-
-**Supervisor:** Engr. Shahnila Badar, Department of Electronic Engineering, MUET Jamshoro
-
----
-
 ## References
 
 1. Y. V. P. Kumar, D. J. Pradeep, M. K. Chakravarthi and G. P. Reddy, "Deep learning-based PID controller tuning for effective speed control of DC shunt motors," in *Proc. IEEE Open Conf. Electr., Electron. Inf. Sci. (eStream)*, Vilnius, Lithuania, Apr. 2025, pp. 1–6. doi: 10.1109/eStream66938.2025.11016876
